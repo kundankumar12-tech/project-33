@@ -1,0 +1,18 @@
+role,skills
+Data Scientist,python;sql;machine learning;statistics;data analysis;pandas;data visualization
+Machine Learning Engineer,python;machine learning;deep learning;tensorflow;pytorch;docker;mlops
+Data Analyst,sql;excel;data analysis;data visualization;statistics;tableau;python
+Data Engineer,python;sql;spark;airflow;etl;aws;data modeling
+DevOps Engineer,aws;docker;kubernetes;ci/cd;linux;terraform;automation;git
+Cloud Engineer,cloud computing;aws;azure;terraform;linux;networking;automation
+Cloud Architect,cloud computing;aws;azure;kubernetes;networking;security;terraform
+Site Reliability Engineer,linux;kubernetes;python;monitoring;automation;cloud computing;networking
+System Administrator,linux;networking;bash;automation;security;virtualization;monitoring
+Backend Developer,java;python;sql;apis;git;docker;data structures
+Frontend Developer,javascript;html;css;react;git;typescript;ui design
+Full Stack Developer,javascript;react;node.js;sql;apis;git;html;css
+Mobile App Developer,kotlin;swift;java;apis;git;ui design;firebase
+Cybersecurity Analyst,security;networking;linux;python;penetration testing;monitoring;cryptography
+QA Automation Engineer,selenium;python;java;ci/cd;automation;git;testing
+Software Engineer,data structures;algorithms;java;python;git;sql;testing
+AI Research Engineer,python;deep learning;pytorch;mathematics;algorithms;machine learning;statistics

@@ -1,0 +1,13 @@
+
+Your profile: python, cloud computing, automation
+
+Top 3 career paths:
+1. Site Reliability Engineer  - 61% match
+     you have: python, automation, cloud computing
+     to learn: linux, kubernetes, monitoring, networking
+2. Cloud Engineer  - 48% match
+     you have: cloud computing, automation
+     to learn: aws, azure, terraform, linux, networking
+3. QA Automation Engineer  - 29% match
+     you have: python, automation
+     to learn: selenium, java, ci/cd, git, testing
